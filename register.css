@@ -212,7 +212,8 @@ textarea::placeholder {
 
 /* Tombol Daftar */
 
-button[type="submit"] {
+button[type="submit"],
+button[type="button"] {
 
     width: 100%;
 
@@ -236,7 +237,8 @@ button[type="submit"] {
 
 /* Hover tombol */
 
-button[type="submit"]:hover {
+button[type="submit"]:hover,
+button[type="button"]:hover {
 
     background-color: #000000;
 }
@@ -285,7 +287,8 @@ button[type="submit"]:hover {
     input[type="date"],
     select,
     textarea,
-    button[type="submit"] {
+    button[type="submit"],
+    button[type="button"] {
 
         font-size: 16px;
     }
